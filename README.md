@@ -14,7 +14,8 @@ Kapcsolók: `./aes67rx -h`. Szolgáltatásként a vevőn: `vevo/aes67rx.service`
 Az adó (laptop: PipeWire + ptp4l grandmaster) minden beállítása egyetlen szkriptben van, és bármikor visszaállítható gyárira:
 
 ```bash
-kuldo/aes67-laptop.sh install          # telepítés / frissítés (--p2p: peer-to-peer késleltetésmérés)
+kuldo/aes67-laptop.sh deps             # függőségek ellenőrzése, telepítő parancs a disztribúcióhoz
+kuldo/aes67-laptop.sh install          # telepítés / frissítés (--p2p, -i IFACE, --ip CIDR)
 kuldo/aes67-laptop.sh status           # mi van telepítve, mi fut
 kuldo/aes67-laptop.sh uninstall        # minden általa telepített elem törlése
 ```
